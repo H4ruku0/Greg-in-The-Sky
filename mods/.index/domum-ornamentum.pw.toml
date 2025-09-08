@@ -1,0 +1,13 @@
+filename = 'domum_ornamentum-1.20.1-1.0.291-snapshot-universal.jar'
+name = 'Domum Ornamentum'
+side = 'both'
+
+[download]
+hash = '3544e2197b7c376fbc7650fff8502a7a3397357e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6870756
+project-id = 527361

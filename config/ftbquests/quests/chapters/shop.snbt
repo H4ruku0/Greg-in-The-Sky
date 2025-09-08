@@ -1,0 +1,28 @@
+{
+	autofocus_id: "4DEEEEE9114EA11A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "shop"
+	group: "0EB9AC3039BAF540"
+	icon: "farmingforblockheads:market"
+	id: "4AA53819C433C560"
+	order_index: 2
+	quest_links: [ ]
+	quests: [{
+		description: [
+			"This section is the shop, where you can buy useful items."
+			""
+			"There is no purchase limit for items; as long as you have enough coins, you can buy items."
+		]
+		id: "4DEEEEE9114EA11A"
+		shape: "square"
+		tasks: [{
+			id: "4D04A5A6D4724646"
+			type: "checkmark"
+		}]
+		title: "&cShop info"
+		x: 0.5d
+		y: -1.5d
+	}]
+	title: "&fShop"
+}

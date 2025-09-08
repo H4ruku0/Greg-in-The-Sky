@@ -1,0 +1,13 @@
+filename = 'NuclearCraft-1.20.1-1.2.6-rc.7.jar'
+name = 'NuclearCraft: Neoteric'
+side = 'both'
+
+[download]
+hash = '45c9a5671274f11f02ae54d585a86b67bc23836c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6914181
+project-id = 840010

@@ -1,0 +1,13 @@
+filename = 'mae2-2.0.0-beta.c.jar'
+name = 'Modern AE2 Additions'
+side = 'both'
+
+[download]
+hash = '5033f5ce274b07096e45e781eef6cc5cf1d28868'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6827727
+project-id = 1028068

@@ -1,0 +1,13 @@
+filename = 'AdvancedAE-1.1.4-1.20.1.jar'
+name = 'AdvancedAE'
+side = 'both'
+
+[download]
+hash = 'fbea13e0b8f9017aa85e30db5bbabc7adedd8b14'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6916770
+project-id = 1084104

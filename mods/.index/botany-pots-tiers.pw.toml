@@ -1,0 +1,13 @@
+filename = 'BotanyPotsTiers-Forge-1.20.1-6.0.2.jar'
+name = 'Botany Pots Tiers'
+side = 'both'
+
+[download]
+hash = '3ee7a8d8af480f807a8849693c4b46ec21a5d454'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5953202
+project-id = 526754

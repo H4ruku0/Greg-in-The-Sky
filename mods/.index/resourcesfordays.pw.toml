@@ -1,0 +1,13 @@
+filename = 'rfd-2.0.0.jar'
+name = 'ResourcesForDays - A CoobleForDays Addon'
+side = 'both'
+
+[download]
+hash = 'cadeb9b017d54f495b72f64ed7b0709a6adf10d2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4586344
+project-id = 635043

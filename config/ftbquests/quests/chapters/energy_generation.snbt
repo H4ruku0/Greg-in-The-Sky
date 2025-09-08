@@ -1,0 +1,153 @@
+{
+	autofocus_id: "145C7F2E8A3A63CA"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "energy_generation"
+	group: "3AED2B12FFB87B4A"
+	icon: "thermal_extra:dynamo_frost"
+	id: "6D6E57621C5659EE"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"14F398AA4C20B8C1"
+				"763FABB692778B9E"
+				"6D0F3A03576F03DF"
+			]
+			description: [
+				"&6For now&r this will be your main source of energy."
+				""
+				"This can be automated with the &2sugarcane farm&r, and later upgraded to &6steam dynamos&r."
+			]
+			id: "1886D29AF51705D8"
+			subtitle: "Cook some"
+			tasks: [{
+				id: "6E13042E51EB19E1"
+				item: "thermal:dynamo_stirling"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1886D29AF51705D8"]
+			description: ["You might want to check out these dynamos. Remember that you have &5EMI&r to see the recipes and how these dynamos generate energy."]
+			id: "362C9AC059175DF3"
+			shape: "octagon"
+			tasks: [{
+				id: "4EE3A24F85C36F54"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "thermal:dynamos"
+					}
+				}
+				type: "item"
+			}]
+			title: "Other Dynamos"
+			x: -5.5d
+			y: 2.5d
+		}
+		{
+			description: [
+				"This modpack focuses early and mid-game energy generation on RF. From mid-game onward, there will be new ways to generate energy, including Gregtech multiblocks."
+				""
+				"Check out this section to see the existing methods for generating energy."
+			]
+			id: "145C7F2E8A3A63CA"
+			subtitle: "yummy"
+			tasks: [{
+				id: "2A77768F6C035CAB"
+				type: "checkmark"
+			}]
+			title: "&cEnergy Generation Info"
+			x: -8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["145C7F2E8A3A63CA"]
+			icon: "kubejs:universal_circuit_lv"
+			id: "14F398AA4C20B8C1"
+			rewards: [{
+				id: "446888855CBFD557"
+				item: "laserio:energy_overclocker_card_tier_1"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0BA31F12F3EBDCCC"
+				type: "checkmark"
+			}]
+			title: "Energy in LV"
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["14F398AA4C20B8C1"]
+			icon: "kubejs:universal_circuit_mv"
+			id: "72AA32DCBAACCDE9"
+			rewards: [{
+				id: "2CA9B529507322BD"
+				item: "laserio:energy_overclocker_card_tier_2"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5E0D727DF2F37BEE"
+				type: "checkmark"
+			}]
+			title: "&bEnergy in MV"
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["72AA32DCBAACCDE9"]
+			id: "3F0ACA0150DC890A"
+			tasks: [
+				{
+					id: "0AD4BA3005C53097"
+					item: "systeams:steam_dynamo"
+					type: "item"
+				}
+				{
+					id: "7D87AA7B30D8A757"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "systeams:boilers"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["72AA32DCBAACCDE9"]
+			id: "37511E4510A37BC9"
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["37511E4510A37BC9"]
+			id: "493C105BCAFFF462"
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["493C105BCAFFF462"]
+			id: "37AD67FB898B4C1E"
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["37AD67FB898B4C1E"]
+			id: "5013BC42C01D29DD"
+			x: 4.5d
+			y: 0.5d
+		}
+	]
+	title: "&aEnergy Generation"
+}

@@ -1,0 +1,935 @@
+{
+	autofocus_id: "51A3C3FEEB83F4DC"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tier_lv"
+	group: "3AED2B12FFB87B4A"
+	icon: "minecraft:cherry_sapling"
+	id: "46767DD0B460A2D1"
+	order_index: 5
+	quest_links: [
+		{
+			id: "063171F0BA814826"
+			linked_quest: "1886D29AF51705D8"
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			id: "643D524CB8DF3149"
+			linked_quest: "3D89DE26AB0B91AD"
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			icon: "kubejs:universal_circuit_lv"
+			id: "7C04236288E0B5BA"
+			linked_quest: "75DA5E67FAB93E2E"
+			x: -6.0d
+			y: 5.5d
+		}
+	]
+	quests: [
+		{
+			description: ["On your island you will find a block called &b\"Random Ore Generator\"&r with an ore on top, this block generates ores randomly on top of it, with your hammer break the ores."]
+			icon: "simple_resource_generators:random_ore_block_generator_placement"
+			id: "51A3C3FEEB83F4DC"
+			size: 1.5d
+			subtitle: "In this house we hate ex nihilo"
+			tasks: [{
+				id: "7B7DA34454727AFF"
+				type: "checkmark"
+			}]
+			title: "Ore Generation"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51A3C3FEEB83F4DC"]
+			description: ["Also on your island you will find 2 blocks called \"&9Primitive Water Condenser&r and &cPrimitive Lava Condenser&r\", you can right click them with a bucket and fill it, although these blocks do not contain liquid and you cannot use a pipe to get liquid or anything like that."]
+			id: "16C589F31B9A4F6D"
+			tasks: [{
+				id: "67ED720214D4C76C"
+				type: "checkmark"
+			}]
+			title: "Buckets of..."
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["51A3C3FEEB83F4DC"]
+			description: ["Hammering &9Cobblestone&r."]
+			id: "2386FB7465EB99F1"
+			tasks: [{
+				count: 16L
+				id: "6FFF68F02DD974C9"
+				item: { Count: 16, id: "minecraft:gravel" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2386FB7465EB99F1"]
+			description: ["Hammering &9Gravel&r."]
+			id: "48B2C5C7129AE0E3"
+			tasks: [{
+				count: 16L
+				id: "5C48424808382CD0"
+				item: { Count: 16, id: "minecraft:sand" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["48B2C5C7129AE0E3"]
+			description: ["Hammering &9Sand&r."]
+			id: "3F55B19316A99A3D"
+			tasks: [{
+				count: 16L
+				id: "5E37FB375D6DBF29"
+				item: "ex_hammers:dust"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3F55B19316A99A3D"]
+			description: ["Convert dust into clay blocks by right-clicking the Primitive Water Condenser with a dust block."]
+			id: "59D13FCA2AC1E400"
+			tasks: [
+				{
+					count: 16L
+					id: "50404C892225E9EA"
+					item: { Count: 16, id: "minecraft:clay" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "731719C74C710502"
+					item: { Count: 64, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["59D13FCA2AC1E400"]
+			description: ["Botany pots grow trees or seeds passively, but you have to harvest them yourself when they grow."]
+			id: "11E90CB7E98532FC"
+			tasks: [{
+				id: "18ED204B07E4BDCA"
+				item: "botanypots:terracotta_botany_pot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["11E90CB7E98532FC"]
+			description: ["Hopper botany pots passively grow trees or seeds and deposit them in an inventory below them, you can also use item pipes."]
+			id: "22CB55100DF976B6"
+			optional: true
+			shape: "octagon"
+			tasks: [{
+				id: "326EBF95999CAB97"
+				item: "botanypots:terracotta_hopper_botany_pot"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["22CB55100DF976B6"]
+			description: ["Botany Pots Tiers is a mod that adds advanced versions of Botany Pots, these have 3 versions that increase the harvest speed and the amount of harvest."]
+			id: "0261731A81DD6E03"
+			optional: true
+			shape: "octagon"
+			tasks: [
+				{
+					id: "46E56350692A3BA6"
+					item: "botanypotstiers:elite_terracotta_hopper_botany_pot"
+					type: "item"
+				}
+				{
+					id: "45DE6B27E40E1B58"
+					item: "botanypotstiers:ultra_terracotta_hopper_botany_pot"
+					type: "item"
+				}
+				{
+					id: "1E688FE024E77089"
+					item: "botanypotstiers:creative_terracotta_hopper_botany_pot"
+					type: "item"
+				}
+			]
+			title: "Botany Pots Tiers"
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["51A3C3FEEB83F4DC"]
+			description: ["You'll probably need something better than a regular furnace, check out the adjacent quests."]
+			id: "0422850AF2CB9EC4"
+			subtitle: "Every 200 ticks"
+			tasks: [{
+				id: "76E721369309E3AB"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0422850AF2CB9EC4"]
+			id: "55826896A167BEBB"
+			subtitle: "Every 180 ticks"
+			tasks: [{
+				id: "729A0F2AE625A3BB"
+				item: "ironfurnaces:copper_furnace"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["55826896A167BEBB"]
+			id: "3CE205DBA4B0B1A2"
+			subtitle: "Every 160 ticks"
+			tasks: [{
+				id: "2774C891A3448C5B"
+				item: "ironfurnaces:iron_furnace"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3CE205DBA4B0B1A2"]
+			id: "1303BADEE11C8BE7"
+			subtitle: "Every 120 ticks"
+			tasks: [{
+				id: "3501D862DD3508AC"
+				item: "ironfurnaces:gold_furnace"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1303BADEE11C8BE7"]
+			id: "5FC43AA021D9B80C"
+			subtitle: "Every 80 ticks"
+			tasks: [{
+				id: "00F5560C2F68B624"
+				item: "ironfurnaces:diamond_furnace"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5FC43AA021D9B80C"]
+			id: "41A3A5FBF623C788"
+			subtitle: "Every 40 ticks"
+			tasks: [{
+				id: "7DEC24ADEE0144C3"
+				item: "ironfurnaces:emerald_furnace"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["41A3A5FBF623C788"]
+			id: "7E141A5D323D0202"
+			subtitle: "Every 20 ticks"
+			tasks: [{
+				id: "0B6A8413E1D2A320"
+				item: "ironfurnaces:obsidian_furnace"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7E141A5D323D0202"]
+			id: "279D6A84D9661FD7"
+			subtitle: "Every 5 ticks"
+			tasks: [{
+				id: "5E94E52155B80170"
+				item: "ironfurnaces:netherite_furnace"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0422850AF2CB9EC4"]
+			description: [
+				"Why make tools out of iron if we can make them out of iron?"
+				""
+				"These tools are a little better than iron tools but not as good as steel ones, cook iron ingots and you will get wrouth iron ingots."
+			]
+			id: "3841CE123567B081"
+			tasks: [
+				{
+					id: "44563997DBC57956"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_hammer"
+						tag: {
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								Damage: 0
+								HarvestLevel: 2
+								MaxDamage: 383
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56659E3C99A0344A"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_file"
+						tag: {
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								Damage: 0
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "46291CCAD87D7570"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_mortar"
+						tag: {
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								Damage: 0
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "73688EC5C5686E23"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_screwdriver"
+						tag: {
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								Damage: 0
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0286E30E2D9232B9"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_wrench"
+						tag: {
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								Mode: 2b
+							}
+							GT.Tool: {
+								Damage: 0
+								HarvestLevel: 2
+								MaxDamage: 383
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3DAAE6FD41B44043"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_crowbar"
+						tag: {
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								Damage: 0
+								HarvestLevel: 2
+								MaxDamage: 383
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "18D8E9340CE6EBD7"
+					item: {
+						Count: 1
+						id: "gtceu:wood_mallet"
+						tag: {
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								Damage: 0
+								MaxDamage: 127
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "20F67B2ABA41B689"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_saw"
+						tag: {
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								HarvestIce: 1b
+							}
+							GT.Tool: {
+								Damage: 0
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Tool´s Set"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3841CE123567B081"]
+			description: ["Gregtech axes have the ability to cut down an entire tree, and they also consume durability as if you had cut it down."]
+			id: "6552D2A812C46106"
+			tasks: [{
+				id: "6BC3CCF0DB8B1AD5"
+				item: {
+					Count: 1
+					id: "gtceu:wrought_iron_axe"
+					tag: {
+						DisallowContainerItem: 0b
+						GT.Behaviours: {
+							DisableShields: 1b
+							TreeFelling: 1b
+						}
+						GT.Tool: {
+							Damage: 0
+							HarvestLevel: 2
+							MaxDamage: 383
+							ToolSpeed: 4.0f
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			title: "Tree Chopping"
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["55826896A167BEBB"]
+			id: "645CDB54F760A414"
+			optional: true
+			shape: "octagon"
+			subtitle: "Better Furnaces"
+			tasks: [
+				{
+					id: "412B0AC4A9888BB2"
+					item: "ironfurnaces:augment_speed"
+					type: "item"
+				}
+				{
+					id: "5D4073AE5736A553"
+					item: "ironfurnaces:augment_fuel"
+					type: "item"
+				}
+			]
+			title: "Furnace Augments"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["55826896A167BEBB"]
+			id: "149DA8547DE1D196"
+			optional: true
+			shape: "octagon"
+			subtitle: "Copy and Paste"
+			tasks: [{
+				id: "2F956FC30F0EEA94"
+				item: "ironfurnaces:item_copy"
+				type: "item"
+			}]
+			title: "Ctrl + C, Ctrl + V"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3841CE123567B081"]
+			description: ["&6Mining Hammers&r are useful for mining in a 3x3 area, although here they will only be useful if you combine them with Resource Generators."]
+			id: "3BE7BD8527FA9355"
+			tasks: [{
+				id: "3F1FA08C66DFA331"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:tools/mining_hammers"
+					}
+				}
+				title: "Any Mining Hammers"
+				type: "item"
+			}]
+			title: "3x3 Mining"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3841CE123567B081"]
+			id: "36F06F632095D2EE"
+			tasks: [{
+				id: "0254FF996337339A"
+				item: "gtceu:rubber_plate"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3841CE123567B081"]
+			id: "763FABB692778B9E"
+			tasks: [{
+				id: "165080957CEA6789"
+				item: "simplefluidgenerators:basic_water_generator"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0422850AF2CB9EC4"]
+			id: "4DA2A3CFB4B94D5C"
+			tasks: [
+				{
+					count: 64L
+					id: "0B8C43A1D7CA53F9"
+					item: { Count: 64, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "09ADF0A17E7CC991"
+					item: { Count: 64, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "53101707C7B3039F"
+					item: "gtceu:tin_ingot"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "49A941070C13571E"
+					item: { Count: 64, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6A571C8F4DA4B453"
+					item: { Count: 16, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			title: "Useful Materials"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4DA2A3CFB4B94D5C"]
+			description: [
+				"There are&6 many ways&r you can move your items and fluids; you can use Gregtech pipes, Prettypipes, and LaserIO."
+				""
+				"&6Remember&r, Gregtech pipes require their respective conveyor belt or pump to work."
+			]
+			id: "588298E202C19696"
+			tasks: [{
+				id: "66FCA87DA7085E8C"
+				type: "checkmark"
+			}]
+			title: "Moving Items"
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4DA2A3CFB4B94D5C"]
+			id: "6D0F3A03576F03DF"
+			tasks: [{
+				count: 32L
+				id: "53C31C1408964B92"
+				item: { Count: 32, id: "gtceu:red_alloy_dust" }
+				type: "item"
+			}]
+			title: "Micro Craftings"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6D0F3A03576F03DF"
+				"36F06F632095D2EE"
+			]
+			id: "39B424863369B18E"
+			tasks: [{
+				id: "5C1EDC9AFFCBF95C"
+				item: "gtceu:red_alloy_single_cable"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4DA2A3CFB4B94D5C"]
+			description: [
+				"This pack includes a Snad, but this is the &cRedstone Edition&r, which means that when the Snad receives a &cRedstone pulse&r, it rapidly grows crops."
+				""
+				"This will be very useful for creating a &2sugarcane farm&r, which you can use in your dynamos and start generating energy. It can also be used later to make &2biomass&r."
+				""
+				"An interesting fact is that in version 1.12.2 of Snad it had this same mechanic but that was a bug and it was not intentional, later it was made useful."
+				"{@pagebreak}"
+				"Create a &9simple setup&r: place the snad and use &credstone dust&r to connect the redstone clock pulse to the snad, Then, set the clock &cto the highest speed&r to make the sugarcane grow faster. To harvest, use a collector item in a nearby drawer with the void upgrade to prevent overflow. To harvest the sugarcane, create a simple system."
+				""
+				"On the second level of the sugarcane, &6place pistons&r pointing forward, and &6observers&r facing forward on top. Place a solid block and redstone dust behind the pistons, and that's it."
+			]
+			id: "5EE99F3A096A2BD8"
+			subtitle: "But, Redstone Edition"
+			tasks: [
+				{
+					id: "0C857D242B0FB94F"
+					item: "snad:snad"
+					type: "item"
+				}
+				{
+					id: "0D2598E2F871F175"
+					item: "itemcollectors:basic_collector"
+					type: "item"
+				}
+				{
+					id: "212CCE46241073F7"
+					item: "functionalstorage:void_upgrade"
+					type: "item"
+				}
+				{
+					id: "6553FB5AB3AE23BD"
+					item: "redstoneclock:redstone_clock"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"3841CE123567B081"
+				"4DA2A3CFB4B94D5C"
+				"7BDA889872B4905E"
+			]
+			description: ["This little guy is made by combining &9wrouth iron&r dust and &9coal or charcoal dust&r, then you have steel dust that you can smelt in a furnace to get the ingot."]
+			id: "66D5C91B732B63B0"
+			tasks: [{
+				id: "62899F3C8C39708E"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6D0F3A03576F03DF"]
+			description: [
+				"The &cbest way to move RF&r energy right now is to use LaserIO cards and nodes."
+				""
+				"Each node can&6 interact with its 6 sides&r and can&6 hold up to 9 cards per side&r: &9fluid, items, energy, or redstone&r. "
+				"Simply place an energy card in &4extraction adjacent to your energy source&r and another in &ainsertion adjacent to where you want to input energy&r. "
+				""
+				"These nodes can be &6connected to each other&r, and the distance between each node is a maximum of &98 blocks&r."
+			]
+			id: "0876D9BBB2B9F7BF"
+			rewards: [
+				{
+					id: "178C817B7D73E24C"
+					item: "laserio:laser_wrench"
+					type: "item"
+				}
+				{
+					id: "1C120E123F6477E5"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "laserio:laseriobook"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "IO, IO, IO"
+			tasks: [
+				{
+					count: 2L
+					id: "6801960D647EECD1"
+					item: { Count: 2, id: "laserio:laser_node" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "65487504A870DDDF"
+					item: { Count: 2, id: "laserio:card_energy" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "211E35AF89AA283B"
+					item: { Count: 2, id: "laserio:energy_overclocker_card_tier_1" }
+					type: "item"
+				}
+			]
+			title: "Energy Cards"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"0876D9BBB2B9F7BF"
+				"1886D29AF51705D8"
+				"299B20B78F9FE2D5"
+			]
+			description: [
+				"Energy Converters are blocks that convert &6RF energy to EU energy&r and &9vice versa&r. They come with this configuration by default, but if you'd like to reverse it, right-click with a soft mallet."
+				""
+				"Converters come in various &9types&r 1A, 4A, 8A, and 16A, which represents the &9amps&r the converter draws. There are also 64A converters."
+				""
+				"Something you should know is that the conversion from RF to EU is 4 to 1 and vice versa, &6so 64 of RF equals 16 of EU&r."
+			]
+			id: "25B6D2D481482A14"
+			subtitle: "RF to EU, EU to RF"
+			tasks: [{
+				id: "76BF3EF92268F54C"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_1a_energy_converter"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_4a_energy_converter"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_8a_energy_converter"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_16a_energy_converter"
+							}
+							{
+								Count: 1b
+								id: "gtmutils:lv_64a_energy_converter"
+							}
+						]
+					}
+				}
+				title: "Any LV Converter"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"66D5C91B732B63B0"
+				"45BCD0877E46159A"
+			]
+			id: "3163D543081C2915"
+			tasks: [
+				{
+					count: 8L
+					id: "386425F0AA4083E2"
+					item: { Count: 8, id: "gtceu:resistor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3259DB6C026C2A8A"
+					item: { Count: 8, id: "gtceu:vacuum_tube" }
+					type: "item"
+				}
+				{
+					id: "5737F618ADC62D13"
+					item: "gtceu:resin_printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "Subcomponents"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"39B424863369B18E"
+				"3163D543081C2915"
+			]
+			id: "299B20B78F9FE2D5"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7D3BA728F9941670"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["25B6D2D481482A14"]
+			description: [
+				"Each Gregtech tier has a specific &aamperage&r, &4if you give it more voltage than the machine can handle then it explodes&r, but if you give it less then the machine may not work properly."
+				""
+				"Check out the following list to get a &6better understanding&r of the GT tiers and their voltage:"
+				""
+				"&7LV&r: 32"
+				"&bMV&r: 128"
+				"&6HV&r: 512"
+				"&5EV&r: 2048"
+				"&9IV&r: 8192"
+				""
+				"And others."
+				"For each new level you will need the &ccorresponding converter and the appropriate cable&r."
+				"{@pagebreak}"
+				"&6Cables have a loss for each block the energy travels through&r; you can reduce this loss by &6insulating&r the cable."
+				"Later, you can create &9cables that have no loss&r per block."
+				""
+				"You'll need a &9different cable for each tier&r, capable of supporting that voltage: &732&r, &b128&r, &6512&r, etc."
+				"Remember that you can use &5EMI&r to view the stats. &9Each cable also includes information about the amperage and voltage&r. The thicker the cable, the more amps it can handle."
+				""
+				"&4DO NOT CONNECT AN LV MACHINE TO AN MV CABLE OR ANYTHING LIKE THAT.&r"
+			]
+			icon: "gtceu:soc_wafer"
+			id: "60B17D4149509B3D"
+			subtitle: "CAUTION WITH THIS!!"
+			title: "&cAmperage and Voltage"
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3D89DE26AB0B91AD"]
+			id: "2B9E1F1A57C47038"
+			subtitle: "To The Goal"
+			tasks: [{
+				id: "7F3758F23AD073D0"
+				type: "checkmark"
+			}]
+			title: "&cCircuit Progress Line"
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			id: "7BDA889872B4905E"
+			tasks: [{
+				count: 32L
+				id: "5AF43E3B366F88F2"
+				item: { Count: 32, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["11E90CB7E98532FC"]
+			id: "159B961C69ACC556"
+			subtitle: "Free Charcoal"
+			tasks: [
+				{
+					id: "0C1F4FD07F04CE48"
+					item: "gtceu:coke_oven"
+					type: "item"
+				}
+				{
+					count: 25L
+					id: "37754932BFA44402"
+					item: { Count: 25, id: "gtceu:coke_oven_bricks" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["159B961C69ACC556"]
+			description: [
+				"With 3 coke oven hatches you can automate charcoal, thanks to the botany pots."
+				""
+				"1 For output Creosote Oil, Useful later."
+				"1 For input wood."
+				"1 For output Charcoal."
+			]
+			id: "0BE9E83B903C1865"
+			subtitle: "Early Automation"
+			tasks: [{
+				count: 3L
+				id: "7B82936A1A04C64C"
+				item: { Count: 3, id: "gtceu:coke_oven_hatch" }
+				type: "item"
+			}]
+			title: "Coke Oven Hatch"
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["51A3C3FEEB83F4DC"]
+			description: ["Make a 3x3 areas of Random Ore Generator (placement), and use your mining hammer in those."]
+			id: "395029A71B4CFF5A"
+			subtitle: "More Ores"
+			tasks: [{
+				id: "7E8FE12837766876"
+				type: "checkmark"
+			}]
+			title: "Little Tip"
+			x: 0.0d
+			y: -1.5d
+		}
+	]
+	title: "&fChapter - New Generation"
+}

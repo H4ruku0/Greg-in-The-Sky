@@ -1,0 +1,13 @@
+filename = 'antiblocksrechiseled-0.4.7.jar'
+name = 'AntiBlocksReChiseled'
+side = 'both'
+
+[download]
+hash = '5552f050074b626c99ac6b22aacfb750fd6fb33f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6746599
+project-id = 715567

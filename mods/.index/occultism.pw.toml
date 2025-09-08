@@ -1,0 +1,13 @@
+filename = 'occultism-1.20.1-1.151.0.jar'
+name = 'Occultism'
+side = 'both'
+
+[download]
+hash = '34d3c68a9bb0b5771cbb3a519179a9f6e1fddbea'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6940571
+project-id = 361026

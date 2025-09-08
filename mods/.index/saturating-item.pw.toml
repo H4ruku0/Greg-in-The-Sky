@@ -1,0 +1,13 @@
+filename = 'saturatingitem-1.0.01.jar'
+name = 'Saturating Item'
+side = 'both'
+
+[download]
+hash = 'e4c859a37fdf7d3a60d3310d942ba1b4782f3e77'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5064848
+project-id = 955429

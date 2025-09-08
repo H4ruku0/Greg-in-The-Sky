@@ -1,0 +1,13 @@
+filename = 'SimpleFluidGeneratorsJAR1.06.jar'
+name = 'Simple Fluid Generators'
+side = 'both'
+
+[download]
+hash = 'b2f31e4856ca5b078ff93896d58255a198badb67'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5220173
+project-id = 982862

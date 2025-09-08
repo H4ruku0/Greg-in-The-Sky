@@ -1,0 +1,13 @@
+filename = 'BotanyTrees-Forge-1.20.1-9.0.18.jar'
+name = 'Botany Trees'
+side = 'both'
+
+[download]
+hash = '895528ac9daddff96192a31f68f22c1f4f3ce493'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6002883
+project-id = 411357

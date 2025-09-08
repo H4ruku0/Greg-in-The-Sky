@@ -1,0 +1,13 @@
+filename = 'embersrekindled-1.20.1-1.4.1.jar'
+name = 'Embers Rekindled'
+side = 'both'
+
+[download]
+hash = 'd89fe281fb821d97afb1ba5f723b82b344b17ffb'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6791537
+project-id = 300777

@@ -1,0 +1,13 @@
+filename = 'ExtendedAE-1.20-1.4.4-forge.jar'
+name = 'ExtendedAE'
+side = 'both'
+
+[download]
+hash = '3c10e9aa3f2a02021b61bd0ef9af51b9e27552d5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6870350
+project-id = 892005

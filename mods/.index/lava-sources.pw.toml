@@ -1,0 +1,13 @@
+filename = 'lava_sources_1.20.1_1.0.0.jar'
+name = 'Lava Sources'
+side = 'both'
+
+[download]
+hash = '6ab19f0fd2f4b78e666ab35697d47b2259310524'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4911657
+project-id = 643463

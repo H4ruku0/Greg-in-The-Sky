@@ -1,0 +1,13 @@
+filename = 'Super Factory Manager (SFM)-MC1.20.1-4.25.0.jar'
+name = 'Super Factory Manager ( SFM )'
+side = 'both'
+
+[download]
+hash = '02897a8e624561382b45e6bdc69116a423f58f5e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6954649
+project-id = 306935

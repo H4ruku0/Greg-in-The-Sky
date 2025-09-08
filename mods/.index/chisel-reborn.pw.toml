@@ -1,0 +1,13 @@
+filename = 'chisel-forge-2.0.0+mc1.20.1.jar'
+name = 'Chisel Reborn [Forge/Fabric/NeoForge]'
+side = 'both'
+
+[download]
+hash = 'c90e989d1f002b70bbe41234f0208c927159e39f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6266130
+project-id = 551763

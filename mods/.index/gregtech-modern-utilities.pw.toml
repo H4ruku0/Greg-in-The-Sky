@@ -1,0 +1,13 @@
+filename = 'gtmutils-2.2.1.jar'
+name = 'GregTech Modern Utilities'
+side = 'both'
+
+[download]
+hash = '3659407acae547159353b23b11d839bd5372e272'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6880669
+project-id = 1235020

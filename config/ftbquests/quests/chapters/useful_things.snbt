@@ -1,0 +1,667 @@
+{
+	autofocus_id: "69CD7543372449DE"
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "useful_things"
+	group: "0EB9AC3039BAF540"
+	icon: "torchmaster:feral_flare_lantern"
+	id: "4411CF95E6EBCA58"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7CC87F6D6DB492E8"
+			tasks: [{
+				id: "11ADEEBB3D0DD79F"
+				item: "torchmaster:feral_flare_lantern"
+				type: "item"
+			}]
+			title: "Torchmaster"
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			description: ["In this section you can find useful items that you can use, some are blocked up to a certain voltage and others simply are not, you can use &5EMI&r to check the recipes."]
+			id: "69CD7543372449DE"
+			tasks: [{
+				id: "4138183E87BA5071"
+				type: "checkmark"
+			}]
+			title: "Useful Things"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "63320A75EEBDDC4C"
+			tasks: [{
+				id: "00AE29B77E87C484"
+				item: "buildinggadgets2:gadget_building"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			id: "0C803BB919E0349F"
+			tasks: [{
+				id: "7A12C19AA042C37C"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "constructionwand:stone_wand"
+								tag: {
+									Damage: 0
+									wand_options: { }
+								}
+							}
+							{
+								Count: 1b
+								id: "constructionwand:iron_wand"
+								tag: {
+									Damage: 0
+									wand_options: { }
+								}
+							}
+							{
+								Count: 1b
+								id: "constructionwand:diamond_wand"
+								tag: {
+									Damage: 0
+									wand_options: { }
+								}
+							}
+							{
+								Count: 1b
+								id: "constructionwand:infinity_wand"
+								tag: {
+									wand_options: { }
+								}
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Construction Wand"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "3FBE2679B5B95E8E"
+			tasks: [{
+				id: "4CC634C05535092E"
+				item: "hyperbox:hyperbox"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "35444A29138DF229"
+			tasks: [
+				{
+					id: "76315E60536AA19F"
+					item: "laserio:laser_node"
+					type: "item"
+				}
+				{
+					id: "19F14B1E5349B371"
+					item: "laserio:laser_wrench"
+					type: "item"
+				}
+			]
+			title: "LaserIO"
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			id: "4BCEC4CEC162D085"
+			tasks: [
+				{
+					id: "2F1AB39C965D85D2"
+					item: "fluxnetworks:flux_point"
+					type: "item"
+				}
+				{
+					id: "5D2B9E8AD5348935"
+					item: "fluxnetworks:flux_plug"
+					type: "item"
+				}
+			]
+			title: "Flux Networks"
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			id: "101AC8F9507A9D08"
+			tasks: [{
+				id: "52C60E5C2B8E92C7"
+				item: {
+					Count: 1
+					id: "shrink:shrinking_device"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			id: "41C8D69352775A40"
+			tasks: [{
+				id: "600092B6B3B48AF2"
+				item: {
+					Count: 1
+					id: "rechiseled:chisel"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			id: "1F3DDC5A493EC0FD"
+			tasks: [{
+				id: "1DDC5C507604B713"
+				item: "farmingforblockheads:market"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			id: "21AE53039A57AB93"
+			tasks: [{
+				id: "1248DE8141BA9174"
+				item: "gtmutils:omnibreaker"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			id: "049ACF92D06BDC37"
+			tasks: [{
+				id: "3C6C50FA59AD49E1"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "ironchests:diamond_chest"
+							}
+							{
+								Count: 1b
+								id: "ironchests:iron_chest"
+							}
+							{
+								Count: 1b
+								id: "ironchests:gold_chest"
+							}
+							{
+								Count: 1b
+								id: "ironchests:copper_chest"
+							}
+							{
+								Count: 1b
+								id: "ironchests:gold_barrel"
+							}
+							{
+								Count: 1b
+								id: "ironchests:crystal_chest"
+							}
+							{
+								Count: 1b
+								id: "ironchests:iron_barrel"
+							}
+							{
+								Count: 1b
+								id: "ironchests:netherite_barrel"
+							}
+							{
+								Count: 1b
+								id: "ironchests:netherite_chest"
+							}
+							{
+								Count: 1b
+								id: "ironchests:obsidian_chest"
+							}
+							{
+								Count: 1b
+								id: "ironchests:crystal_barrel"
+							}
+							{
+								Count: 1b
+								id: "ironchests:copper_barrel"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Iron Chests: Restocked"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "05EA61F62A1FFE20"
+			tasks: [{
+				id: "00AB1FA7C2CF3C6A"
+				item: "enderstorage:ender_chest"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "72C581A9163CC205"
+			tasks: [{
+				id: "7F852A7C12983B9F"
+				item: "enderstorage:ender_pouch"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "75CB0E882A8978A2"
+			tasks: [{
+				id: "6FB94B05822CBD6A"
+				item: "enderstorage:ender_tank"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "2A994857F325F39E"
+			tasks: [{
+				id: "1ACBDC38AE5F2DAB"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemcollectors:advanced_collector"
+							}
+							{
+								Count: 1b
+								id: "itemcollectors:basic_collector"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Item Collectors"
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			id: "6D99E302EC44D8C0"
+			tasks: [{
+				id: "675C009960CFF912"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "ironchests:iron_dolly"
+								tag: {
+									Damage: 0
+								}
+							}
+							{
+								Count: 1b
+								id: "ironchests:diamond_dolly"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Dollys"
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			id: "1CC40CF5CE117DAA"
+			tasks: [{
+				id: "3FE5AE2C7BDB12AF"
+				item: {
+					Count: 1
+					id: "travelersbackpack:standard"
+					tag: {
+						StarterUpgrades: {
+							Items: [{
+								Count: 1b
+								id: "travelersbackpack:tanks_upgrade"
+							}]
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "Traveler´s Backpack"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "5BEA8B58FA5018B9"
+			tasks: [{
+				id: "7B374419D5A66AB6"
+				item: {
+					Count: 1
+					id: "itemfilters:mod"
+					tag: {
+						value: "prettypipes"
+					}
+				}
+				type: "item"
+			}]
+			title: "Pretty Pipes"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "7E9878A8826B4F28"
+			tasks: [
+				{
+					id: "234E6712F676B098"
+					item: "merequester:requester"
+					type: "item"
+				}
+				{
+					id: "4B699CAC48E5E52D"
+					item: "merequester:requester_terminal"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "7B3368BF35F89497"
+			tasks: [{
+				id: "45F198C4344DD47B"
+				item: "pccard:card_programmed_circuit"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "271F23A7C9486283"
+			tasks: [{
+				id: "0BAA866528B11AE2"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "botanypots:all_botany_pots"
+					}
+				}
+				type: "item"
+			}]
+			title: "Botany Pots"
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "7931D041EB7758ED"
+			tasks: [{
+				id: "24023CE814328C8E"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "simplemagnets:advancedmagnet"
+								tag: { }
+							}
+							{
+								Count: 1b
+								id: "simplemagnets:basicmagnet"
+								tag: { }
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Simple Magnets"
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			id: "05A68453872F54E0"
+			tasks: [{
+				id: "17D794DF4B3CCE31"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "trashcans:item_trash_can"
+							}
+							{
+								Count: 1b
+								id: "trashcans:liquid_trash_can"
+							}
+							{
+								Count: 1b
+								id: "trashcans:energy_trash_can"
+							}
+							{
+								Count: 1b
+								id: "trashcans:ultimate_trash_can"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Trash Cans"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["35F9967A1005C3F0"]
+			id: "0EBD46D6FC0FE5B7"
+			rewards: [{
+				auto: "disabled"
+				command: "/gamerule doDaylightCycle false"
+				elevate_perms: true
+				id: "6BD2AFC1A7612A98"
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "0C0AAF596B117664"
+				type: "checkmark"
+			}]
+			title: "Day Cycle, Off"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["54A15A201B30626D"]
+			id: "3D327521531A11DB"
+			rewards: [{
+				command: "/gamerule doWeatherCycle false"
+				elevate_perms: true
+				id: "700E56BDB7A9DAE6"
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "1429A14D3DA676C5"
+				type: "checkmark"
+			}]
+			title: "Weather Cycle, Off"
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6CD24763457E6FF0"]
+			id: "70A1DF2A21F5666A"
+			rewards: [{
+				command: "/ae2 channelmode infinite"
+				elevate_perms: true
+				id: "5198583C701FCD38"
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "6C35D1E981271B53"
+				type: "checkmark"
+			}]
+			title: "AE2 Channel Off"
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			id: "6E1163FDA2E9F363"
+			tasks: [{
+				id: "029955E7D31257E0"
+				item: {
+					Count: 1
+					id: "itemfilters:mod"
+					tag: {
+						value: "ppfluids"
+					}
+				}
+				type: "item"
+			}]
+			title: "Pretty Pipes: Fluids"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["35F9967A1005C3F0"]
+			id: "77B22B29B45486B9"
+			rewards: [{
+				auto: "disabled"
+				command: "/gamerule doDaylightCycle true"
+				elevate_perms: true
+				id: "6E3CA6E59DA0BBBE"
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "11E8617AC3BA9747"
+				type: "checkmark"
+			}]
+			title: "Day Cycle, On"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["54A15A201B30626D"]
+			id: "22C2D20FFD75A777"
+			rewards: [{
+				command: "/gamerule doWeatherCycle true"
+				elevate_perms: true
+				id: "37D9E36CACF054C1"
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "296B58A4C03D47D9"
+				type: "checkmark"
+			}]
+			title: "Wheater Cycle, On"
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6CD24763457E6FF0"]
+			id: "4E8CC53630B0B094"
+			rewards: [{
+				command: "/ae2 channelmode default"
+				elevate_perms: true
+				id: "555FFF5FC2D810D4"
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "09733AC374355B0E"
+				type: "checkmark"
+			}]
+			title: "AE2 Channel On"
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"For some strange reason, you can make your tools unbreakable with just a block of netherite."
+				""
+				"Place the block on the ground and, with the tool in your hand, right-click it."
+			]
+			id: "2ACE7AD807061A2D"
+			tasks: [{
+				id: "3B1477E5683151DC"
+				item: "minecraft:netherite_block"
+				type: "item"
+			}]
+			title: "Unbreaking X"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			id: "35F9967A1005C3F0"
+			shape: "square"
+			tasks: [{
+				id: "5826DA8F6E89BFF4"
+				type: "checkmark"
+			}]
+			title: "Unlock DayCycle"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "54A15A201B30626D"
+			shape: "square"
+			tasks: [{
+				id: "11B5FD55E58BC5AA"
+				type: "checkmark"
+			}]
+			title: "Unlock WheaterCycle"
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			id: "6CD24763457E6FF0"
+			shape: "square"
+			tasks: [{
+				id: "406EDDD71759CBDB"
+				type: "checkmark"
+			}]
+			title: "Unlock AE2 Channel Mode"
+			x: 7.0d
+			y: 0.0d
+		}
+	]
+	title: "&fUseful Things"
+}

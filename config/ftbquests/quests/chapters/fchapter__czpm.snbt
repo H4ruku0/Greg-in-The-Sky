@@ -1,0 +1,12 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fchapter__czpm"
+	group: "3AED2B12FFB87B4A"
+	id: "39D62D3181AD4F45"
+	order_index: 12
+	quest_links: [ ]
+	quests: [ ]
+	title: "&fChapter - &cZPM"
+}

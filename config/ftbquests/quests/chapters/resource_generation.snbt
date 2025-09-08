@@ -1,0 +1,11 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "resource_generation"
+	group: "3AED2B12FFB87B4A"
+	id: "058F4FF4C59AB5A2"
+	order_index: 3
+	quest_links: [ ]
+	quests: [ ]
+	title: "&dResource Generation"
+}

@@ -1,0 +1,13 @@
+filename = 'ExtraQuests-1.5.4-1.20.1-Forge.jar'
+name = 'ExtraQuests (for FTB Quests)'
+side = 'both'
+
+[download]
+hash = '2b109ba067f8cb47f73e09de64d8ef69a1b40a0d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6925831
+project-id = 964194

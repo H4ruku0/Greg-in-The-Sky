@@ -1,0 +1,143 @@
+{
+	autofocus_id: "076B198EB45A3992"
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "gregitsky_info"
+	group: "3AED2B12FFB87B4A"
+	icon: "ftbquests:book"
+	id: "6FF23C12D72DDFD2"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"This modpack focuses on automatable and self-sustaining resource generation, item automation, new processing lines, new methods for generating energy focused on RF, and later, Gregtech."
+				""
+				"You'll be able to find new ways to acquire things, recipes have been modified, there's no Steam Age, and you start from LV. Each stage will take longer than usual to integrate new mechanics, new multiblocks, and items."
+				""
+				"By the way, one of my future plans is for the modpack to include voltages after UHV+"
+				""
+				"-&bMrFrilled&r"
+			]
+			icon: "minecraft:writable_book"
+			id: "076B198EB45A3992"
+			rewards: [{
+				id: "2595E18A065EF7B1"
+				item: {
+					Count: 1
+					id: "ex_hammers:netherite_hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "Gregitsky"
+			tasks: [{
+				id: "024B3B3E35711D04"
+				type: "checkmark"
+			}]
+			title: "&fGreg in The Sky"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["As you may have noticed, this is a skyblock modpack. I will try to add new content from time to time so that it is not a common gregtech skyblock modpack. The progression will involve new mods to unlock the next technological eras or voltages."]
+			id: "469688AFA6BF7FE5"
+			tasks: [{
+				id: "66D27A4FC63568F3"
+				type: "checkmark"
+			}]
+			title: "Skyblock"
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			description: ["To make progression easier and help players, I've decided to start with a basic AE2 system. You'll be able to store some items and liquids in it. While this option is granted, AE2 and its addons have modified recipes that follow the progression line. It's helpful to read the book to learn more and use EMI to view the recipes."]
+			icon: "ae2:controller"
+			id: "76C41F0DF38CADB8"
+			subtitle: "Applied Energistics 2"
+			tasks: [{
+				id: "437AF01CCE76DA03"
+				type: "checkmark"
+			}]
+			title: "&dAE2"
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			description: ["This modpack is in &cWIP&r, which means it's still in progress and will be constantly updated. It also means that some recipes, items, and other things may change during this time, as well as their use or obtaining. This will also be done to fix any issues that may arise."]
+			icon: "ftbquests:barrier"
+			id: "66F7BCA4E30E9845"
+			subtitle: "Modpack WIP"
+			tasks: [{
+				id: "1BFB62ED905B1977"
+				type: "checkmark"
+			}]
+			title: "&cWIP info"
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"Because the modpack is a work in progress, issues may arise, including recipes that don't exist, broken functionality, errors with certain items, etc. That's why I'm leaving my Discord community here, where you can join if you have any problems or questions. You can also comment with your suggestions, which are welcome, and if you'd like to support the modpack in any other way."
+				""
+				"&5Discord&r: https://discord.gg/ekcF2kafTM"
+				""
+				"&bWithout further ado, thank you for downloading Greg in the Sky.&r"
+			]
+			id: "505BCD46B31B2B4C"
+			subtitle: "Any problem?"
+			tasks: [{
+				id: "6B486F5961F53284"
+				type: "checkmark"
+			}]
+			title: "&5Discord"
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			description: [
+				"This modpack features &9FTB Ultimine&r, which will help you break up to a maximum of &964 blocks&r by breaking only one. These blocks must be adjacent and of the same type, for example, stone blocks, ores, etc."
+				""
+				"By default, it's set to the&9 GRAVE key&r, but you can change it in the settings. For it to work, you must hold the key while breaking the block."
+			]
+			id: "24CEDAC99CA87728"
+			tasks: [{
+				id: "77C5715178DFB4D9"
+				type: "checkmark"
+			}]
+			title: "FTB Ultimine"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Some missions will give you coins, which you can spend in the Shop."
+				""
+				"There's no other way to get coins right now, so try to use them wisely."
+			]
+			id: "58BD17EBCB83DB12"
+			subtitle: "Money, money, money"
+			tasks: [{
+				id: "352E385041722EFF"
+				type: "checkmark"
+			}]
+			title: "Coins"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "33342EFB73A88618"
+			subtitle: "Use EMI, Use EMI, Use EMI, Use EMI"
+			tasks: [{
+				id: "58AF194E18CA8963"
+				type: "checkmark"
+			}]
+			title: "&dEMI"
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+	title: "&cGregitsky info"
+}

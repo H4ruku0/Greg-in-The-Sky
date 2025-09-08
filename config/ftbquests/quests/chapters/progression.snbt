@@ -1,0 +1,343 @@
+{
+	autofocus_id: "3D89DE26AB0B91AD"
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "progression"
+	group: "0EB9AC3039BAF540"
+	icon: "gtceu:wetware_processor_mainframe"
+	id: "437630124DEA069F"
+	order_index: 1
+	quest_links: [
+		{
+			id: "76241B04020444FB"
+			linked_quest: "299B20B78F9FE2D5"
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "412D3FE9207E9B34"
+			linked_quest: "3163D543081C2915"
+			x: 0.5d
+			y: 1.0d
+		}
+	]
+	quests: [
+		{
+			id: "085840FB1CE4DB0F"
+			shape: "hexagon"
+			tasks: [{
+				id: "018C04E21EF13759"
+				item: "gtceu:lv_voltage_coil"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3E87B5AB22D30E52"
+				"085840FB1CE4DB0F"
+				"3B0CE84895910B22"
+			]
+			id: "4BFC86B36355127E"
+			tasks: [{
+				id: "2B4E654242E8E322"
+				item: "gtceu:lv_energy_input_hatch"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4BFC86B36355127E"]
+			id: "41CCECC4419BBE66"
+			tasks: [{
+				id: "1C8685F2B88017D2"
+				item: "gtceu:cupronickel_coil_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["085840FB1CE4DB0F"]
+			id: "69B1A6C35B0CFCC2"
+			tasks: [{
+				id: "705D4B0315BC7DB7"
+				item: "gtceu:mv_voltage_coil"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"4BFC86B36355127E"
+				"69B1A6C35B0CFCC2"
+			]
+			id: "0A669EF94A1D08C3"
+			tasks: [{
+				id: "52113D85982DDF60"
+				item: "gtceu:mv_energy_input_hatch"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"41CCECC4419BBE66"
+				"0A669EF94A1D08C3"
+			]
+			id: "13264CC7EF60C2F0"
+			tasks: [{
+				id: "072D15300AB40DD2"
+				item: "gtceu:kanthal_coil_block"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"13264CC7EF60C2F0"
+				"769F726C473D8AC4"
+			]
+			id: "0DE7635288AD0AFC"
+			tasks: [{
+				id: "1FB78DC900F3DA8C"
+				item: "gtceu:nichrome_coil_block"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0A669EF94A1D08C3"
+				"05E2912D39E8CE24"
+			]
+			id: "769F726C473D8AC4"
+			tasks: [{
+				id: "505AB128A4AFD09C"
+				item: "gtceu:hv_energy_input_hatch"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["69B1A6C35B0CFCC2"]
+			id: "05E2912D39E8CE24"
+			tasks: [{
+				id: "04580970FF45A4E5"
+				item: "gtceu:hv_voltage_coil"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["05E2912D39E8CE24"]
+			id: "013FDE3B7464224C"
+			tasks: [{
+				id: "550267CBB4F75C85"
+				item: "gtceu:ev_voltage_coil"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"769F726C473D8AC4"
+				"013FDE3B7464224C"
+			]
+			id: "4F8D9AA54FD8288F"
+			tasks: [{
+				id: "4ED61B57B674E514"
+				item: "gtceu:ev_energy_input_hatch"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0DE7635288AD0AFC"
+				"4F8D9AA54FD8288F"
+			]
+			id: "2054CBB9AE6CC5AA"
+			tasks: [{
+				id: "742E5837183E21F8"
+				item: "gtceu:rtm_alloy_coil_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["013FDE3B7464224C"]
+			id: "3F57B9A4AC7ECEA3"
+			tasks: [{
+				id: "7F6535BC05D3DC9B"
+				item: "gtceu:iv_voltage_coil"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"4F8D9AA54FD8288F"
+				"3F57B9A4AC7ECEA3"
+			]
+			id: "6AD3F4792D935B9A"
+			tasks: [{
+				id: "1ADA432A91C8F43B"
+				item: "gtceu:iv_energy_input_hatch"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2054CBB9AE6CC5AA"
+				"6AD3F4792D935B9A"
+			]
+			id: "77538DDE72735ED7"
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			id: "3B0CE84895910B22"
+			optional: true
+			tasks: [{
+				id: "7AF35023924D46F4"
+				item: "gtceu:ulv_voltage_coil"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			description: ["In this section you will find the progress of the modpack, coils, energy hatch, circuits."]
+			id: "3D89DE26AB0B91AD"
+			subtitle: "To The Goal"
+			tasks: [{
+				id: "07FAB0C944BF1323"
+				type: "checkmark"
+			}]
+			title: "&cProgression Line"
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D89DE26AB0B91AD"]
+			id: "3E87B5AB22D30E52"
+			tasks: [{
+				id: "5703883356F072B0"
+				item: "gtceu:electric_blast_furnace"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D89DE26AB0B91AD"]
+			id: "45BCD0877E46159A"
+			subtitle: "To The Goal"
+			tasks: [{
+				id: "09B7EB507CC65628"
+				type: "checkmark"
+			}]
+			title: "&cCircuit Progress Line"
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["45BCD0877E46159A"]
+			description: ["Universal circuits work like any circuit of the same tier, these are very useful for use with AE2 systems."]
+			id: "75DA5E67FAB93E2E"
+			subtitle: "So, are they glitched?"
+			tasks: [{
+				id: "5AEBCE7DCD7DD971"
+				type: "checkmark"
+			}]
+			title: "Universal Circuits"
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"75DA5E67FAB93E2E"
+				"299B20B78F9FE2D5"
+			]
+			id: "65BF9B667E1A1BFC"
+			tasks: [{
+				id: "2E67527DE6EE4811"
+				item: "kubejs:universal_circuit_lv"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3DCF588FBB847FBE"]
+			id: "6A0194B013151352"
+			tasks: [{
+				id: "3953E0DCE16680FD"
+				item: "kubejs:universal_circuit_hv"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["65BF9B667E1A1BFC"]
+			id: "3DCF588FBB847FBE"
+			tasks: [{
+				id: "45293E8F96A2C616"
+				item: "kubejs:universal_circuit_mv"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6A0194B013151352"]
+			id: "05139E2AC32203C1"
+			tasks: [{
+				id: "409D66E5555AF538"
+				item: "kubejs:universal_circuit_ev"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["05139E2AC32203C1"]
+			id: "2F5A5CDD5AF4A46D"
+			tasks: [{
+				id: "1025FEE6B1A7CB4F"
+				item: "kubejs:universal_circuit_iv"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2F5A5CDD5AF4A46D"]
+			id: "6EFF830D39279F5F"
+			tasks: [{
+				id: "1D1FF5D368380C6C"
+				item: "kubejs:universal_circuit_luv"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.0d
+		}
+	]
+	title: "&fProgression"
+}

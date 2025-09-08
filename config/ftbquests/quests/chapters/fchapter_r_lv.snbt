@@ -1,0 +1,31 @@
+{
+	autofocus_id: "73B5EC40CB3D5CFC"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fchapter_r_lv"
+	group: "3AED2B12FFB87B4A"
+	icon: "kubejs:universal_circuit_lv"
+	id: "7379E686C42B0321"
+	order_index: 6
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["60B17D4149509B3D"]
+		id: "2939A5B194CC7F2F"
+		tasks: [
+			{
+				id: "7B180675E80CC388"
+				item: "gtceu:lv_wiremill"
+				type: "item"
+			}
+			{
+				count: 4L
+				id: "4A96603CFB1FB3A8"
+				item: { Count: 4, id: "gtceu:lv_electric_motor" }
+				type: "item"
+			}
+		]
+		x: 0.0d
+		y: 0.5d
+	}]
+	title: "&fChapter -&r LV"
+}
